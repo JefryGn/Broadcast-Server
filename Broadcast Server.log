@@ -1,0 +1,14 @@
+1756245485412:broadcast-server start --port 8080
+1756259631102:mvn clean package
+1756259672084:java -jar target/broadcast-server-1.0.0.jarmvn clean package
+1756259688910:java -jar target/broadcast-server-1.0.0.jar
+1756259716026:bash
+1756333639630:send Hola a todos!
+1756333661720:send "Hola a todos!"
+1756334239088:broadcast-server start --port 8080
+1756334274855:broadcast-server connect --host localhost --port 8080
+1756334499311:send "tu no mete cabra salamanguique"
+1756336015029:broadcast-server start --port 8080
+1756336023960:broadcast-server connect --host localhost --port 8080
+1756336058143:send "Hola mundo!"
+1756336179966:send hollaaaa
